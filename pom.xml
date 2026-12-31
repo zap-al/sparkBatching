@@ -20,7 +20,7 @@
         <dependency>
             <groupId>org.scala-js</groupId>
             <artifactId>scalajs-library_2.11</artifactId>
-            <version>1.0.0-M8</version>
+            <version>1.10.0</version>
         </dependency>
         <dependency>
             <groupId>org.apache.spark</groupId>
